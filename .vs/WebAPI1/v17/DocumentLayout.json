@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "D:\\.Net\\MVC Practice\\WebAPI1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{57A5238C-CEDC-4690-83A0-46789D513DC5}|WebAPI1\\WebAPI1.csproj|d:\\.net\\mvc practice\\webapi1\\webapi1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57A5238C-CEDC-4690-83A0-46789D513DC5}|WebAPI1\\WebAPI1.csproj|solutionrelative:webapi1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{57A5238C-CEDC-4690-83A0-46789D513DC5}|WebAPI1\\WebAPI1.csproj|d:\\.net\\mvc practice\\webapi1\\webapi1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{57A5238C-CEDC-4690-83A0-46789D513DC5}|WebAPI1\\WebAPI1.csproj|solutionrelative:webapi1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57A5238C-CEDC-4690-83A0-46789D513DC5}|WebAPI1\\WebAPI1.csproj|d:\\.net\\mvc practice\\webapi1\\webapi1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{57A5238C-CEDC-4690-83A0-46789D513DC5}|WebAPI1\\WebAPI1.csproj|solutionrelative:webapi1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57A5238C-CEDC-4690-83A0-46789D513DC5}|WebAPI1\\WebAPI1.csproj|d:\\.net\\mvc practice\\webapi1\\webapi1\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57A5238C-CEDC-4690-83A0-46789D513DC5}|WebAPI1\\WebAPI1.csproj|solutionrelative:webapi1\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,13 +38,52 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.Net\\MVC Practice\\WebAPI1\\WebAPI1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebAPI1\\appsettings.json",
+              "ToolTip": "D:\\.Net\\MVC Practice\\WebAPI1\\WebAPI1\\appsettings.json",
+              "RelativeToolTip": "WebAPI1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-28T07:02:10.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\.Net\\MVC Practice\\WebAPI1\\WebAPI1\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebAPI1\\WeatherForecast.cs",
+              "ToolTip": "D:\\.Net\\MVC Practice\\WebAPI1\\WebAPI1\\WeatherForecast.cs",
+              "RelativeToolTip": "WebAPI1\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T07:01:43.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\.Net\\MVC Practice\\WebAPI1\\WebAPI1\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebAPI1\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\.Net\\MVC Practice\\WebAPI1\\WebAPI1\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebAPI1\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T07:01:33.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\.Net\\MVC Practice\\WebAPI1\\WebAPI1\\Program.cs",
               "RelativeDocumentMoniker": "WebAPI1\\Program.cs",
               "ToolTip": "D:\\.Net\\MVC Practice\\WebAPI1\\WebAPI1\\Program.cs",
               "RelativeToolTip": "WebAPI1\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T04:36:36.653Z",
               "EditorCaption": ""
